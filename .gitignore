@@ -12,6 +12,7 @@ env/
 
 # dados 
 *.csv
+!cartoons_clean.csv
 *.xlsx
 *.parquet
 
